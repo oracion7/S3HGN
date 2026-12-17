@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# C++ negative-sampling extension (rebuild locally via cppimport)
+*.so
+
+# IDE & local tools
+.idea/
+.zcode/
+
+# Runtime outputs (auto-created by src/world.py)
+src/tensorboard/
+src/checkpoints/
+src/excel/
+
+# Regenerable dataset splits & normalized-graph cache (auto-created by src/dataloader.py)
+src/data/*/output/
+
+# Local notes and archive (not intended for GitHub)
+docs/
+archive/

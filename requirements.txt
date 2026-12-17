@@ -1,0 +1,10 @@
+# The original experiments were run with Python 3.7 + PyTorch 1.x on Linux/CUDA.
+# Versions are intentionally left unpinned; any reasonably recent stack should work.
+numpy
+pandas
+scipy
+scikit-learn
+torch
+tensorboardX
+cppimport
+openpyxl
